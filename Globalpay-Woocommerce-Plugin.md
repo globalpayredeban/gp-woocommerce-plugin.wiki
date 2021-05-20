@@ -119,4 +119,4 @@ Tecleamos la cantidad a reembolsar y hacemos clic en el botón **Reembolso vía 
 ## 7. Configuración del Webhook
 El complemento incluye la funcionalidad de un webhook para recibir las actualizaciones de transacciones que se realizan. Este webhook recibe notificaciones de transacciones y las actualiza en el administrador y la base de datos de WooCommerce.
 
-Para configurarlo, el comercio debe proporcionar a su asesor comercial de **Globalpay** la dirección donde está instalado el webhook, la url estará en el siguiente formato: https://{{URL-COMMERCE}}/wp-content/plugins/gp-woocommerce-plugin/includes/gp-woocommerce-webhook.php.
+Para configurarlo, el comercio debe proporcionar a su asesor comercial de **Globalpay** la dirección donde está instalado el webhook, la url estará en el siguiente formato: https://{{URL-COMMERCE}}/wp-json/globalpay/webhook/v1/params.
